@@ -167,7 +167,7 @@ An archived city-travel project about quieter spaces and crowd insights. The sou
 
 <!-- city-breakdown:start -->
 <p align="center">
-  <strong>5,564</strong>&nbsp;commits ·
+  <strong>5,565</strong>&nbsp;commits ·
   <strong>14</strong>&nbsp;issues&nbsp;opened ·
   <strong>94</strong>&nbsp;PRs&nbsp;opened ·
   <strong>107</strong>&nbsp;reviews ·
