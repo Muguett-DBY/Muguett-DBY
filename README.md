@@ -171,11 +171,11 @@ An archived city-travel project about quieter spaces and crowd insights. The sou
   <strong>14</strong>&nbsp;issues&nbsp;opened ·
   <strong>95</strong>&nbsp;PRs&nbsp;opened ·
   <strong>107</strong>&nbsp;reviews ·
-  <strong>52</strong>&nbsp;repos&nbsp;created
+  <strong>53</strong>&nbsp;repos&nbsp;created
 </p>
 <!-- city-breakdown:end -->
 
-<sub>GitHub activity shown on my profile over the past year · Updated daily · Generated <!-- city-date -->2026-12-27<!-- /city-date -->. Colours adapt to light and dark themes.</sub>
+<sub>GitHub activity shown on my profile over the past year · Updated daily · Generated <!-- city-date -->2026-12-28<!-- /city-date -->. Colours adapt to light and dark themes.</sub>
 
 <p align="center">
   <picture>
